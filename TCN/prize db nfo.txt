@@ -1,0 +1,5 @@
+Extract prize DB to Lua\TCN\ Folder
+
+This contains the recipes to accomplish the Artisan Prize evolution.
+
+This will allow you to flag recipes to skip by setting the recipeskip field to 1
